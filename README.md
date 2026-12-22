@@ -105,47 +105,40 @@ the agent's autonomy can never violate a hard constraint.
 
 ## Running it
 
-**1. Backend**
-```bash
-cd backend
-pip install -r ../aiml/requirements.txt
-pip install -r requirements.txt
-uvicorn main:app --reload --port 8000
-```
-Swagger docs at http://localhost:8000/docs
 
-- `POST /schedule-threshold-walk` works immediately, no setup needed —
-  it's fully deterministic, no LLM involved.
-- `POST /schedule` (the agentic, LLM-arbitrated path) needs a free Groq
-  key: copy `aiml/.env.example` to `aiml/.env` and paste in a real key
-  from https://console.groq.com/keys. Without it, `/schedule` returns a
-  clear 500 error explaining what's missing rather than a stack trace.
 
-**2. Frontend**
-```bash
+# 1. Go into the project
+cd Sustainable-Cloud-scheduling-main
+
+# 2. Create & activate venv
+python3 -m venv .venv
+source .venv/bin/activate          # macOS / Linux
+# .venv\Scripts\activate           # Windows
+
+# 3. Install Python deps
+pip install -r aiml/requirements.txt
+pip install -r backend/requirements.txt
+
+# 4. Set Groq key (only needed for POST /schedule)
+cp aiml/.env.example aiml/.env
+# then edit aiml/.env and put your real key:
+# GROQ_API_KEY=gsk_your_key_here
+# Get one free at https://console.groq.com/keys
+
+# 5. Install frontend deps
 cd frontend
 npm install
+cd ..
+
+# 6. Start backend (terminal 1)
+cd backend
+uvicorn main:app --reload --port 8000
+# API docs → http://localhost:8000/docs
+
+# 7. Start frontend (terminal 2, new shell, activate venv if needed)
+cd frontend
 npm run dev
-```
-Opens at http://localhost:5173 and proxies `/api/*` to the backend on
-port 8000 (see `vite.config.js`).
-
-**3. Quick sanity check without the frontend** — useful to verify the
-backend is actually working before wiring up a key:
-```bash
-curl -X POST http://localhost:8000/schedule-threshold-walk \
-  -H "Content-Type: application/json" \
-  -d '{"workload_id":"test-1","current_region":"Maharashtra",
-       "candidate_regions":["Gujarat","Karnataka","Telangana","Tamil Nadu","Madhya Pradesh"],
-       "cpu_cores":4,"memory_gb":16,"estimated_kwh":120.0,
-       "max_cost_index":1.5,"max_latency_ms":200.0,"weights":{}}'
-
-curl http://localhost:8000/region-load
-```
-Run the same request twice with different `workload_id`s and you
-should see `region_cumulative_load_after` and `/region-load` reflect
-both workloads — confirming the persistent ledger is actually
-accumulating across requests, not resetting each time.
+# Dashboard → http://localhost:5173
 
 ## Two scheduling algorithms, pick one per request
 
