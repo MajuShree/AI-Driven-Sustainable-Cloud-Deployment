@@ -1,0 +1,138 @@
+{
+  "Andhra Pradesh": {
+    "carbon": 771.35,
+    "water": 3.0
+  },
+  "Arunachal Pradesh": {
+    "carbon": 468.19,
+    "water": 3.0
+  },
+  "Assam": {
+    "carbon": 472.09,
+    "water": 3.0
+  },
+  "Bihar": {
+    "carbon": 914.55,
+    "water": 3.0
+  },
+  "Chandigarh": {
+    "carbon": 380.43,
+    "water": 3.0
+  },
+  "Chhattisgarh": {
+    "carbon": 955.46,
+    "water": 3.0
+  },
+  "Dadra and Nagar Haveli": {
+    "carbon": NaN,
+    "water": 3.0
+  },
+  "Daman and Diu": {
+    "carbon": NaN,
+    "water": 3.0
+  },
+  "Delhi": {
+    "carbon": 774.68,
+    "water": 3.0
+  },
+  "Goa": {
+    "carbon": 850.02,
+    "water": 3.0
+  },
+  "Gujarat": {
+    "carbon": 577.41,
+    "water": 3.0
+  },
+  "Haryana": {
+    "carbon": 754.16,
+    "water": 3.0
+  },
+  "Himachal Pradesh": {
+    "carbon": 61.25,
+    "water": 3.0
+  },
+  "Jammu and Kashmir": {
+    "carbon": 115.39,
+    "water": 3.0
+  },
+  "Jharkhand": {
+    "carbon": 864.84,
+    "water": 3.0
+  },
+  "Karnataka": {
+    "carbon": 761.0,
+    "water": 3.0
+  },
+  "Kerala": {
+    "carbon": 424.49,
+    "water": 3.0
+  },
+  "Madhya Pradesh": {
+    "carbon": 908.76,
+    "water": 3.0
+  },
+  "Maharashtra": {
+    "carbon": 680.0,
+    "water": 3.0
+  },
+  "Manipur": {
+    "carbon": 473.53,
+    "water": 3.0
+  },
+  "Meghalaya": {
+    "carbon": 181.04,
+    "water": 3.0
+  },
+  "Mizoram": {
+    "carbon": 517.81,
+    "water": 3.0
+  },
+  "Nagaland": {
+    "carbon": 565.9,
+    "water": 3.0
+  },
+  "Odisha": {
+    "carbon": 649.08,
+    "water": 3.0
+  },
+  "Puducherry": {
+    "carbon": 1045.59,
+    "water": 3.0
+  },
+  "Punjab": {
+    "carbon": 494.59,
+    "water": 3.0
+  },
+  "Rajasthan": {
+    "carbon": 917.35,
+    "water": 3.0
+  },
+  "Sikkim": {
+    "carbon": 468.95,
+    "water": 3.0
+  },
+  "Tamil Nadu": {
+    "carbon": 732.88,
+    "water": 3.0
+  },
+  "Telangana": {
+    "carbon": 728.6,
+    "water": 3.0
+  },
+  "Tripura": {
+    "carbon": 379.96,
+    "water": 3.0
+  },
+  "Uttar Pradesh": {
+    "carbon": 833.35,
+    "water": 3.0
+  },
+  "Uttarakhand": {
+    "carbon": 178.94,
+    "water": 3.0
+  },
+  "West Bengal": {
+    "carbon": 858.52,
+    "water": 3.0
+  }
+}
